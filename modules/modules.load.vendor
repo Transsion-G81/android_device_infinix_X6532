@@ -40,7 +40,6 @@ cmdq-sec-drv.ko
 fhctl.ko
 nvmem-mt635x-efuse.ko
 mainaf.ko
-mainaf.ko
 ocp81375-mos.ko
 aw36515-mos.ko
 snd-soc-mt6660.ko
