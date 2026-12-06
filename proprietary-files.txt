@@ -1017,7 +1017,7 @@ vendor/lib/libMtkOmxCore.so
 vendor/lib/libMtkOmxGsmDec.so
 vendor/lib/libMtkOmxMp3Dec.so
 vendor/lib/libmp3dec_mtk.so
-vendor/lib/libformatter.so
+vendor/lib/libformatter.so:vendor/lib/libformatter_mtk.so;FIX_SONAME
 vendor/lib/libstagefrighthw.so
 vendor/lib64/libadpcmdec_mtk.so
 vendor/lib64/libcodec2_mtk_c2store.so
