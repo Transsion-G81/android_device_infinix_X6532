@@ -294,7 +294,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.power@1.3.vendor \
     android.hardware.power-service.lineage-libperfmgr \
-    libperfmgr.vendor \
+    libperfmgr \
     vendor.mediatek.hardware.mtkpower@1.2-service.stub \
     libmtkperf_client_vendor \
     libmtkperf_client
@@ -423,7 +423,6 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi.supplicant@1.4.vendor \
     wpa_supplicant \
     hostapd \
-    libwifi-hal-wrapper:64 \
     android.hardware.wifi-service
 
 PRODUCT_COPY_FILES += \
