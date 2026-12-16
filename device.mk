@@ -428,6 +428,17 @@ PRODUCT_PACKAGES += \
     libwifi-hal-mediatek \
     android.hardware.wifi-service
 
+# DTS
+$(call inherit-product, packages/apps/DtsSound/config.mk)
+PRODUCT_PACKAGES += \
+    libdts-eagle-shared \
+    libdtsdsec \
+    libdtsaudio
+
+PRODUCT_COPY_FILES += \
+    $(call find-copy-subdir-files,*,vendor/infinix/X6532/proprietary/vendor/etc/dts,$(TARGET_COPY_OUT_VENDOR)/etc/dts) \
+    vendor/infinix/X6532/proprietary/vendor/etc/init/dts.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dts.rc
+
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/wifi/,$(TARGET_COPY_OUT_VENDOR)/etc/wifi)
 
