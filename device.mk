@@ -369,6 +369,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/lineage/interfaces/power-libperfmgr \
     hardware/mediatek \
     hardware/mediatek/libmtkperf_client \
+    hardware/mediatek/wlan/wifi_hal \
     hardware/millennium
 
 # Thermal
@@ -424,6 +425,7 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi.supplicant@1.4.vendor \
     wpa_supplicant \
     hostapd \
+    libwifi-hal-mediatek \
     android.hardware.wifi-service
 
 PRODUCT_COPY_FILES += \
