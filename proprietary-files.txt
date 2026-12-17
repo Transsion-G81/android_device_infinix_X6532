@@ -1234,3 +1234,4 @@ vendor/lib/soundfx/libdtsaudio.so
 # vendor/lib64/libdts-eagle-shared.so   (reused from the KL5n dump, not in the X6532 dump)
 # vendor/lib64/libdtsdsec.so   (reused from the KL5n dump, not in the X6532 dump)
 # vendor/lib64/soundfx/libdtsaudio.so   (reused from the KL5n dump, not in the X6532 dump)
+# vendor/etc/dts/dts-eagle.lic   (not in the dump; copied from the x6532-dts KSU module)
