@@ -426,10 +426,6 @@ PRODUCT_PACKAGES += \
 
 # DTS
 $(call inherit-product, packages/apps/DtsSound/config.mk)
-PRODUCT_PACKAGES += \
-    libdts-eagle-shared \
-    libdtsdsec \
-    libdtsaudio
 
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,vendor/infinix/X6532/proprietary/vendor/etc/dts,$(TARGET_COPY_OUT_VENDOR)/etc/dts) \
