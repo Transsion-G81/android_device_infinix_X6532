@@ -32,5 +32,3 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemName=$(PRODUCT_SYSTEM_NAME) \
     ProductModel="$(PRODUCT_MODEL)" \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
-
-PRODUCT_PACKAGES += apns-conf.X6532
